@@ -4,14 +4,13 @@ export const skillsData = [
   'Javascript',
   'React',
   'Tailwind',
-  'GitHub',
+  'Git',
   'Bootstrap',
   'Figma',
   'Firebase',
-  'Adobe',
-  'Animaton',
-  'Strapi',
+  'Adobe XD',
   'Canva',
+  'Strapi',
   'Picsart',
 ]
 
